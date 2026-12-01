@@ -1,0 +1,32 @@
+{
+  "name": "社労士 過去問マスター",
+  "short_name": "社労士過去問",
+  "description": "社会保険労務士試験 過去問学習アプリ（選択式・択一式模試・肢別一問一答・e-Gov最新法令照合）",
+  "lang": "ja",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#065f46",
+  "background_color": "#f8fafc",
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
